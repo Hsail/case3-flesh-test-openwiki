@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:22672a20a217838afee71e714edd7d8ab83f87afcdf094e4f9a0e3d65bafc68a",
+  "claims": [
+    {
+      "id": "claim_1fa358638b7f436ea47333f853a0ad9e",
+      "statement": "The entire codebase is pkg/greet.py, a single greet(name: str) -> str function returning f\"Hello, {name}!\", whose Chinese docstring states it exists for the detail-completion isolation test.",
+      "evidence": [
+        {
+          "resource": "repo://pkg/greet.py",
+          "version": "repo-file-v1:sha256:ece5831094a891138a778b2a80da72f7896a98434969f210f324956d61e49094"
+        }
+      ]
+    },
+    {
+      "id": "claim_983e9caada394c08b1ac9bf9d6f6bb45",
+      "statement": "The CI workflow triggers on daily 08:00 UTC cron (\"0 8 * * *\") plus workflow_dispatch, runs on ubuntu-latest with Node.js 22, installs openwiki globally via npm, and runs `openwiki code --update --print`.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L1-L16",
+          "version": "repo-lines-v1:sha256:392f6f8d761f9a649e3b8121a7ecf49166a58316919136f1f9599555fe02feb7:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2MDI3ODdhZjZkY2MwODM0ZGUxMjFjYmIxY2I5NWY5NDU5YjcyMWVhYjAzNDlmMTA1MDFiOTk2YzFjNzdmZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImQ1ZDZjZjdkNDI4Y2E4MTE1ZmM0YmFiYjY4MDczOTAyMzMyN2E3YTlkOTE2M2Y3MDZhMjc2ODdkZDUxNmYzOTkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjA3M2IzOTkxNWQ3ZjUyM2VhNGRmOWU0ZDkwMzA5ZmQ5ZTdmMzk5ZTBmNmMyYjIzMDcxY2EzMDg0YmNlYzgxYzgifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_e12a8087d54c42d8bb2419f5380069c2",
+      "statement": "The workflow uses peter-evans/create-pull-request@v7 to open a PR on branch openwiki/update, committing changes under openwiki, AGENTS.md, CLAUDE.md, and .github/workflows/openwiki-update.yml.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L35-L51",
+          "version": "repo-lines-v1:sha256:c049051021cf14c0802efd8576acf43a8a2cfc3a21873aa156358e9a6cef7890:eyJzZWxlY3RlZExpbmVDb3VudCI6MTcsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6ImI4ZjhiODAyNzQxYWZjN2ZiMzg0MGZlY2RjNDNkN2Y4ZTQwMjNiYmZjYjViN2VjNjVlZTA4ODc5OGQ4NTE3MTMiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0Nzc5NmQzMTczMmZiY2U4OTk4YTJmN2U3YjFiYjk3NTVjMjNlNTg1MDMyMGI5MDkzN2Q4MmMzZmQwZTYyYTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6Ijc3OWI2NmFmN2IyODkyNDVlZDAxNDJlOGNhMjBkOWM0MDc0MjQxYjA1NDFlMDhkOWY3YjUyOTZjZTIwMjJkMmIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_bcaad8b81553430ebe9682e66705f6ec",
+      "statement": "The workflow configures OPENWIKI_PROVIDER=openrouter with model OPENWIKI_MODEL_ID=z-ai/glm-5.2, requires secrets OPENROUTER_API_KEY and LANGSMITH_API_KEY, and enables LangSmith tracing via LANGCHAIN_TRACING_V2=true with LANGCHAIN_PROJECT=openwiki.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L24-L32",
+          "version": "repo-lines-v1:sha256:532eaaf94cc76460ab844403d561abc1305dd61919987e8aa6c46917023b7a4c:eyJzZWxlY3RlZExpbmVDb3VudCI6OSwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiODZjZTBiMGQzYjM4MTIyYmMyNzUxNWE4ZDk2OTYxNWQ5ZTEwZTI4MDY0NGY3NjEyMjFkMDQ0NzlhZDI1MzkzYSIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiZDQyMTdiYWExZmRmNjdjMGI2NjYyZjZlMmY1OGQ5MjY3ZjFlZjc5MDlhMGZlOTMxYzRlMzFlYTlmMDkxZDlmNSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjMsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiMjNmM2I4ODAyYjMxMGZmMmFkZDAwMjZiODJlZTJlOWU1NzE1OTEyZWFmMDgxYWY4NmNlMTEwZGQ2NDJmYzFhMSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjMsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiODUyZTA3OWY3MjEzNDY5MzliMzNiMTRkY2E5YWYwYzQzY2JiNTBhODRmNTJjMTJkN2ViNzA5MmIyY2E2NjBkNCJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_58f6105c3b494f3f92e55d3bb8637b33",
+      "statement": "The repository contains macOS AppleDouble resource-fork artifacts prefixed with ._ (e.g. ._README.md, pkg/._greet.py, ._.github) created by the external SSD filesystem; these are not source code and must be ignored for documentation and analysis.",
+      "evidence": [
+        {
+          "resource": "repo://._README.md",
+          "version": "repo-file-v1:sha256:6d320381798a9b0bfe01dab415600e5d894c91d0f99ffedb907102522c4331e7"
+        },
+        {
+          "resource": "repo://pkg/._greet.py",
+          "version": "repo-file-v1:sha256:6d320381798a9b0bfe01dab415600e5d894c91d0f99ffedb907102522c4331e7"
+        }
+      ]
+    },
+    {
+      "id": "claim_436c81291fd546e2947c9b06b95c0f0e",
+      "statement": "This is a minimal throwaway test repo for the OpenWiki Stage 2 case-3 detail-completion isolation test (confirm-1 from-scratch wiring and confirm-9 token-free visible comparison), not a production project.",
+      "evidence": [
+        {
+          "resource": "repo://README.md",
+          "version": "repo-file-v1:sha256:7a2f054f9c632eeea3c1d21173ab05a2790edbdbf0c545a12871cb4349ec8484"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.9.0",
+    "at": "2026-12-12T00:56:43.963Z"
+  }
+}
