@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "pageVersion": "sha256:496fb8cc6cbc14a436b7bc1032ec23b55c590df3993509fb38ae67fd3aedfea1",
+  "claims": [
+    {
+      "id": "claim_664bd7839cfe443289d3a246023451af",
+      "statement": "The entire codebase is a single function greet(name: str) -> str in pkg/greet.py that returns an f-string greeting 'Hello, {name}!', and its Chinese docstring states it is provided for the detail-completion isolation test (供细节补全隔离测试用).",
+      "evidence": [
+        {
+          "resource": "repo://pkg/greet.py#L1-L3",
+          "version": "repo-lines-v1:sha256:ece5831094a891138a778b2a80da72f7896a98434969f210f324956d61e49094:eyJzZWxlY3RlZExpbmVDb3VudCI6MywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiM2UyZWU4MWMwZDkwNmEzYjkyMjc5YjZiODM0MTExYTEyYjBjZDExOGZlM2Q1YjkyNTVlZjQzYmE4OGVmY2ViZiIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDgwNzY0YWFiNTc4YjlkNzcxNWMzYmU5M2I0ZWRjNTFlZjViYTAxNjAwZWFlMTVmZjlmNGMyMDAyZTBhNTlmZSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_21d0932a9df94a4bbfc740f728442f56",
+      "statement": "The OpenWiki Update workflow triggers on manual workflow_dispatch or a daily cron schedule '0 8 * * *' (08:00 UTC), runs on ubuntu-latest, and sets up Node.js version 22 before installing openwiki globally via npm.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L1-L24",
+          "version": "repo-lines-v1:sha256:f407cc9d428fbe5d1e7c472b649d244236eeb5eee4471d9cdb53f9d08a9c221d:eyJzZWxlY3RlZExpbmVDb3VudCI6MjQsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA2MDI3ODdhZjZkY2MwODM0ZGUxMjFjYmIxY2I5NWY5NDU5YjcyMWVhYjAzNDlmMTA1MDFiOTk2YzFjNzdmZmYiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6Ijg2Y2UwYjBkM2IzODEyMmJjMjc1MTVhOGQ5Njk2MTVkOWUxMGUyODA2NDRmNzYxMjIxZDA0NDc5YWQyNTM5M2EiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6IjFlZDQ3YjY2NjQyNTQ1OWFhZjBlM2I1ODc3NzcxOTMxMzY5NzViYzg2NjJjOThhOTBmNmFhZmUyYjMxNTZlMWEifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_38fe829ea4924ad6814a50ba081cd044",
+      "statement": "The workflow runs 'openwiki code --update --print' with OPENWIKI_PROVIDER=openrouter, OPENWIKI_MODEL_ID=z-ai/glm-5.2, using OPENROUTER_API_KEY for model access and LANGSMITH_API_KEY for LangSmith tracing (LANGCHAIN_PROJECT=openwiki, LANGCHAIN_TRACING_V2=true).",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L26-L38",
+          "version": "repo-lines-v1:sha256:6399c66e5c397057baacc3883582241f35922a6fda8ee58722cde124658b2d10:eyJzZWxlY3RlZExpbmVDb3VudCI6MTMsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjAxYmE0NzE5YzgwYjZmZTkxMWIwOTFhN2MwNTEyNGI2NGVlZWNlOTY0ZTA5YzA1OGVmOGY5ODA1ZGFjYTU0NmIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5YmEwMjZkOGQ5YTE4ZjQ2YjRmNjBhNGM4MGYzZjMzYTlhMzJiZDMzODE3MGUxZWVmMTlhMGExNzUxYzlkNjkiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6IjQ4NzFjMTIzMmZiNDliODgyYWYyNTIxOTM1MzQ2ODRjYjg5NTdhMjViM2IxMjAyZGYyZGQ0MjA0ZjlhYWQyNWIiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjozLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImMxNGEyMGI3MjFmODUyMDhjM2U5NzU3MjMzOGNmZDI0ZmRjYTNlZTk4N2FlODIyOTM1YzAyMjIwNTcwOTEzNTMifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_8c34a686833845d7b8b5772b358c3d27",
+      "statement": "The workflow uses peter-evans/create-pull-request@v7 (pinned to commit 22a9089034f40e5a961c8808d113e2c98fb63676) to open a PR on branch openwiki/update, committing changes under openwiki, AGENTS.md, CLAUDE.md, and .github/workflows/openwiki-update.yml.",
+      "evidence": [
+        {
+          "resource": "repo://.github/workflows/openwiki-update.yml#L40-L51",
+          "version": "repo-lines-v1:sha256:79810bf74316ce6b8ed917ec01c31b347e09127afb7621829a1d42a980f659ae:eyJzZWxlY3RlZExpbmVDb3VudCI6MTIsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjZhOTYyZTdlOWI4YWY3MWQ1NDhjOTZhZDI2NTZmZWE4NWM0NDg1MjQ2MDllNTUwYWY1Y2ViMDllZDkyZGFmYTIiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6ImY0Nzc5NmQzMTczMmZiY2U4OTk4YTJmN2U3YjFiYjk3NTVjMjNlNTg1MDMyMGI5MDkzN2Q4MmMzZmQwZTYyYTAiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjozLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImM2ZWIwNTY0ZjEzMGJlNDk2YzMzNDYzZWY3OTc1NDEyYTU0YWNlNDFhYTI0NGYzYzI2ZWM5MDk3ZjkwMmI3ODgiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        }
+      ]
+    },
+    {
+      "id": "claim_1433b512f7f1459f9a6f46200c633afa",
+      "statement": "README.md states this is a minimal throwaway repo for the OpenWiki Stage 2 case-3 细节补全隔离真跑 exercise (confirm-1 从零接线 / wiring from scratch plus confirm-9 免 token 可见对照 / token-free visible comparison), explicitly not a teaching demo and to be discarded after use.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L4",
+          "version": "repo-lines-v1:sha256:7a2f054f9c632eeea3c1d21173ab05a2790edbdbf0c545a12871cb4349ec8484:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM3YzVjODg4ZTVhYzA0YzYzOTU1Y2QxNzdlZWVlMzkwNGVlOTQ5ZGMwMjA1NTkyY2E2NGNiZmIxOWYyZTI4NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTNmY2JlOTgzMmRjZjFlY2MwYWI5NzI4NTY0NjNkNTk0MjY1Y2Q5MjA0MWYxOGRiMmEzZmJiYzVmOTQ5M2ZhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_bd17be29d07f4471b9b0d73c2c2eda64",
+      "statement": "AGENTS.md and CLAUDE.md are standard OpenWiki boilerplate: AGENTS.md describes the generated openwiki evidence index and just-in-time retrieval guidance, and CLAUDE.md simply references @AGENTS.md.",
+      "evidence": [
+        {
+          "resource": "repo://AGENTS.md#L1-L16",
+          "version": "repo-lines-v1:sha256:3f65427f27766385406120665601b3866f854937467101977cfcd5ab695bd575:eyJzZWxlY3RlZExpbmVDb3VudCI6MTYsImZpcnN0U2VsZWN0ZWRMaW5lSGFzaCI6IjVmMTgwZjljMTI2OTAzYmNjMzMxYWE5NTQ1NmU0OTQ0NGE3ZDRkMDExZThhMmE4M2Y1ZGM4NzAyMzkxODEyZDAiLCJsYXN0U2VsZWN0ZWRMaW5lSGFzaCI6IjA5Zjc4NzE0ODkzYWE3Nzk0MmNlYTFjNGEyZTAyMzFkYmI3ZmEyYTQxYTcwYzgxNDYwYTNjNjc1NjJkYTNhYWEiLCJwcmVjZWRpbmdDb250ZXh0TGluZUNvdW50IjowLCJwcmVjZWRpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUiLCJmb2xsb3dpbmdDb250ZXh0TGluZUNvdW50IjowLCJmb2xsb3dpbmdDb250ZXh0SGFzaCI6ImUzYjBjNDQyOThmYzFjMTQ5YWZiZjRjODk5NmZiOTI0MjdhZTQxZTQ2NDliOTM0Y2E0OTU5OTFiNzg1MmI4NTUifQ"
+        },
+        {
+          "resource": "repo://CLAUDE.md#L1-L7",
+          "version": "repo-lines-v1:sha256:cd617c809957b5aeb601ce9856109475f6da8ed78835148d17c3097dd4daa848:eyJzZWxlY3RlZExpbmVDb3VudCI6NywiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNWYxODBmOWMxMjY5MDNiY2MzMzFhYTk1NDU2ZTQ5NDQ0YTdkNGQwMTFlOGEyYTgzZjVkYzg3MDIzOTE4MTJkMCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiMDlmNzg3MTQ4OTNhYTc3OTQyY2VhMWM0YTJlMDIzMWRiYjdmYTJhNDFhNzBjODE0NjBhM2M2NzU2MmRhM2FhYSIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    },
+    {
+      "id": "claim_22bcd54e315545a4865f3f127df260ef",
+      "statement": "The repository root contains macOS AppleDouble resource-fork artifacts prefixed with ._ (e.g. ._.github, ._AGENTS.md, ._CLAUDE.md, ._openwiki, ._pkg, ._README.md) created by the external SSD filesystem; these are filesystem artifacts, not source code, and must be ignored for documentation and analysis.",
+      "evidence": [
+        {
+          "resource": "repo://README.md#L1-L4",
+          "version": "repo-lines-v1:sha256:7a2f054f9c632eeea3c1d21173ab05a2790edbdbf0c545a12871cb4349ec8484:eyJzZWxlY3RlZExpbmVDb3VudCI6NCwiZmlyc3RTZWxlY3RlZExpbmVIYXNoIjoiNGM3YzVjODg4ZTVhYzA0YzYzOTU1Y2QxNzdlZWVlMzkwNGVlOTQ5ZGMwMjA1NTkyY2E2NGNiZmIxOWYyZTI4NCIsImxhc3RTZWxlY3RlZExpbmVIYXNoIjoiNTNmY2JlOTgzMmRjZjFlY2MwYWI5NzI4NTY0NjNkNTk0MjY1Y2Q5MjA0MWYxOGRiMmEzZmJiYzVmOTQ5M2ZhNiIsInByZWNlZGluZ0NvbnRleHRMaW5lQ291bnQiOjAsInByZWNlZGluZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSIsImZvbGxvd2luZ0NvbnRleHRMaW5lQ291bnQiOjAsImZvbGxvd2luZ0NvbnRleHRIYXNoIjoiZTNiMGM0NDI5OGZjMWMxNDlhZmJmNGM4OTk2ZmI5MjQyN2FlNDFlNDY0OWI5MzRjYTQ5NTk5MWI3ODUyYjg1NSJ9"
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "by": "openwiki/0.10.1",
+    "at": "2026-12-19T13:41:11.456Z"
+  }
+}
